@@ -69,6 +69,7 @@ add. Drift over 5 points means it's time.
 | **Drift** | Now − Target: positive (orange +) is overweight, negative is underweight |
 | **Trade** | What brings it back to target: **Sell** (red) or **Buy** (green), in dollars and shares |
 | **Unrealized** | Gain or loss against the cost per share, in dollars and % |
+| **vs value** | How far the price is below (green from 25%) or above (red) the stock's [intrinsic value](#intrinsic-value); **Value…** until you've opened its panel once. Tap it to open the panel |
 | **The line below** | The orders to place, sells first so they free the cash for the buys |
 | **Log this rebalance** | Records the trades and the new cash in [Schedule](#schedule) |
 
@@ -106,6 +107,32 @@ exactly what it got.
 than selling at a loss. It reads the dip as NVDA's own (the basket down
 34.7% from its high, SPY only 6.6%), so extra buys call for caution. Check
 its numbers against the tables: a small local model can get details wrong.
+
+## Intrinsic value
+
+A Buffett-style estimate of what a business is worth, opened from the **vs
+value** column above or from **Intrinsic value…** on a chart's company card.
+Stocks only: funds, ETFs and most foreign companies don't file the reports it
+reads.
+
+| Part | What it shows |
+|---|---|
+| **Owner earnings method** | Cash from operations minus capital spending, averaged over the last 3 years, grown at the growth rate for the years set, then at the growth after, each year discounted to today; per share. With the margin of safety against the price |
+| **Book value method** | Book value per share grown at its own history, plus the dividends paid along the way, discounted to today. Suits steady, asset-heavy businesses |
+| **Owner earnings (3-yr average)** | The starting figure and the shares it's divided by |
+| **Growth, Years, Growth after, Discount rate** | Your assumptions, kept per stock on this device. Growth starts at the company's history (0–15%), Discount at today's 10-year Treasury yield; **Reset to suggested** goes back |
+| **The table** | The last 6 years: net income, cash from operations, capital spending, owner earnings, book value and dividends per share |
+| **Refresh** | Fetches the figures again (they're kept 7 days) |
+
+The figures come free from the SEC (the companies' annual 10-K reports) and
+the yield from the U.S. Treasury. The SEC asks every program reading them for
+a contact email: the first time, type yours; it stays on this device and goes
+only to the SEC, with each request.
+
+**Margin of safety** is 1 − price ÷ value: green from 25% below the value,
+red when the price is above it. It's an estimate, not advice: a couple of
+points of growth or discount rate move the value by a third or more, and
+young, loss-making or cyclical companies give odd answers.
 
 ## Dip monitor
 

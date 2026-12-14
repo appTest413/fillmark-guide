@@ -35,6 +35,12 @@ account, no Fillmark server holding your data, and no analytics or tracking.
   provider's terms. The Rebalancer's review sends percentages only. A local
   model (Ollama) runs on your PC and sends nothing anywhere; setting it up
   downloads Ollama and the model from ollama.com.
+- **Intrinsic value** (company card, Rebalancer): only when you open it,
+  Fillmark asks the U.S. Securities and Exchange Commission (SEC) for the
+  company's reported figures, and the U.S. Treasury for today's interest
+  rates. The SEC requires a contact email from programs that read its data:
+  the one you type goes only to the SEC, with those requests. Nothing about
+  your holdings is sent.
 - **Problem reports**: only when you send one, Fillmark submits what you
   typed or picked, plus the app's version, your device type and recent error
   messages, to a form its publisher receives. It never includes your journal,

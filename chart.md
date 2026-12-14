@@ -16,7 +16,9 @@ Above the chart:
 
 - **The company name**: click it for the company card (sector, market cap,
   P/E, dividend, beta, 52-week range, average volume, next earnings; needs
-  Tastytrade).
+  Tastytrade). For a stock (not an ETF), **Intrinsic value…** on the card
+  opens a Buffett-style estimate of what the business is worth from its
+  SEC annual reports: see [Intrinsic value](rebalancer.md#intrinsic-value).
 - **The trend badge**: the symbol's daily trend state: ↑ **Uptrend** or
   ↓ **Downtrend** with its strength (1–3 bars: weak, moderate, strong), or
   ↔ **Range-bound**. Beside it, **MKT** gives the same for SPY. Hover for the
