@@ -18,16 +18,17 @@
 One search box for both:
 
 - **How to**: step-by-step guides (getting started, connecting, importing,
-  sync, the Rebalancer, AI, taxes…).
+  sync, the Rebalancer, intrinsic value, AI, taxes…).
 - **Definitions**: every term and number Fillmark shows, with what it means,
   how it's worked out, and where it comes from (expectancy, R, MAE, IV rank,
-  squeeze, trend state, market regime, each Radar signal and alert rule).
+  squeeze, trend state, market regime, each Radar signal and alert rule,
+  intrinsic value and margin of safety).
 
 ### Definitions
 
 ![Help → Definitions: the Market group with Market regime, Moving-average trend, Trend state, VIX level, VIX term structure and Breadth, each with its meaning, how Fillmark decides and the source](images/help-definitions.png)
 
-Grouped by topic (Market, Indicators, Positions, Radar, Rebalancer…). Each
+Grouped by topic (Market, Indicators, Positions, Radar, Rebalancer, Value…). Each
 entry has three parts:
 
 | Part | What it says |

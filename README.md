@@ -31,6 +31,7 @@ Each screen has its own page:
 | | [Taxes (estimate)](taxes.md) | Section 1256, short- and long-term, wash sales, carryback |
 | | [AI paper trading](ai-paper-trading.md) | Let an AI trade a play-money account (PC only) |
 | | [Rebalancer](rebalancer.md) | Baskets at target weights, drift, dips, projection |
+| | [Intrinsic value](rebalancer.md#intrinsic-value) | What a business is worth, Buffett-style, from its SEC reports |
 | **More** | [Recording](recording.md) | What Fillmark records in the background |
 | | [Connections](connections.md) | Brokers and data providers |
 | | [Sync and the phone](sync.md) | Your other devices, through OneDrive or Google Drive |
