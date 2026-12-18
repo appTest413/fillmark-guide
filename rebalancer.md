@@ -60,6 +60,7 @@ add. Drift over 5 points means it's time.
 |---|---|
 | **Value now** | The basket's value at the prices below, and whose shares it uses |
 | **New cash to add** | Money you're putting in now; the trades spend it. "after" is the value once it's in |
+| **To all stocks** | On (the default): the new cash is spread over every stock by its target. Off: tick the box by each stock that should get it; they share it by their targets, and the others are rebalanced without it. **Log this rebalance** turns it back on |
 | **Largest drift** | The biggest gap between a stock's share and its target, in percentage points; over 5 says rebalance |
 | **Prices** | The date of the prices used: the daily close (today's while the market is open). **Refresh prices** updates them |
 | **Price**, **Day** | The latest price and today's change |
@@ -100,6 +101,7 @@ exactly what it got.
 | **Review this basket / Start over** | Asks for a review; once there's an answer, starts a fresh one |
 | **The answer** | Balance (drift against the 5-point limit), Concentration, The Dip (market-wide or stock-specific), Taxes before selling, and What to watch next |
 | **Ask a follow-up** (below the answer) | Ask more about the same basket, e.g. "what if I add TSLA?" |
+| **Past reviews** (folded) | Every review kept with the basket (the latest 20), newest first: its date, the AI and model, how many follow-ups, and the first line of the answer. Click the date to open it here (a follow-up continues it); **Remove** deletes it, on your other devices too. They sync like the baskets, percentages only, and go when the basket is deleted |
 | **What's sent** (folded) | The exact data the AI got: percentages only |
 
 **Reading the example:** the review sees what the Rebalance table shows (NVDA
@@ -151,7 +153,8 @@ extra buys.
 | **SPY from its high** | The same for the market, to compare |
 | **The orange line** | Market-wide or stock-specific, and which stock is behind it |
 | **The line under it** | A warning when one holding is over a quarter of the basket |
-| **The tier ruler and cards** | −10% normal dip, −20% bear market, −30% crash. A red card is reached; **Mark as bought** records that you made that tier's extra buy |
+| **The tier ruler and cards** | −10% normal dip, −20% bear market, −30% crash, each with its extra buy (see [How much to buy](#how-much-to-buy)). A red card is reached; **Add to new cash** puts its amount into Rebalance, **Mark as bought** records that you made that tier's extra buy |
+| **Dip reserve** | The three tiers' buys added up: the money to keep aside, and the emergency-fund reminder |
 | **Each stock**: Weight | Its share of the basket's value now |
 | **From its high** | Its own drop from its 1-year high close |
 | **Part of the basket's move** | How many of the basket's percentage points since the basket's high come from this stock |
@@ -170,6 +173,36 @@ whole basket now would mostly add to NVDA. Find out why it's down first
 - **Mark as bought** so you don't buy the same dip twice (kept per account;
   a new high starts over).
 - Dip buys work best as extra money, not cash held back waiting.
+
+### How much to buy
+
+Each tier's extra buy is sized to what you put in, not fixed dollars:
+
+| Tier | Basket drop | Extra buy | With $100/month | With $500/month | With $2,000/month |
+|---|---|---|---|---|---|
+| 1 · Normal dip | −10% | 1× your regular buy | $100 | $500 | $2,000 |
+| 2 · Bear market | −20% | 2× | $200 | $1,000 | $4,000 |
+| 3 · Crash | −30% | 4× | $400 | $2,000 | $8,000 |
+
+- **The regular buy** is the basket's buy reminder amount (Baskets → Buy
+  reminder), as a month's worth: a buy every 2 weeks counts × 26 ÷ 12.
+  **Dip buys** on Baskets switches to your own three amounts instead.
+- **The dip reserve** is the three added up (7 months of regular buys): the
+  money to keep aside so a deep fall never forces a sale. No reserve? Use
+  the next months' regular buys early: tier 1 is next month's, tier 2 the
+  next two, tier 3 the next four, and the regular buys pause until they're
+  used up.
+- **Add to new cash** on a reached tier puts its amount into Rebalance's new
+  cash, so the trades there spread it over the basket at its targets.
+- **A stock alone in a dip** ([Stocks in a dip](#stocks-in-a-dip)) gets half
+  its tier's amount, since one stock's fall is riskier than the basket's,
+  with the shares it buys at today's price. Less than one share: buy a
+  fraction if your broker allows it, or let it add up.
+
+> **FYI: build an emergency fund first.** Keep 3–6 months of living
+> expenses in cash before setting money aside for dip buys. Dip buys are
+> extra; they shouldn't use money you may need when a crash comes with a
+> lost job or a big bill.
 
 Because the dip uses the shares you hold *now*, buying a lot more of one
 stock changes the basket's past-year line: it's worked out as if you'd held
@@ -233,7 +266,9 @@ How it's worked out:
    did worse) to a good one (1 in 10 did better).
 4. **Dip buys follow real falls**: a tier's extra buy happens when the
    replayed basket is down that far from its high (10, 20, 30%), once per
-   fall.
+   fall. The monthly buy and the tier amounts start from the basket's own
+   ([How much to buy](#how-much-to-buy)); without a regular buy set, $500 a
+   month and $500 / $1,000 / $2,000.
 
 Price only: dividends aren't in the bars, so dividend payers come out a
 little low.

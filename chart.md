@@ -99,6 +99,14 @@ area scrolls.
 The status at the top right says the source (Tastytrade, Alpaca, or
 "Sample" for made-up prices). See [Connections](connections.md).
 
+Bars are kept on your device and topped up each time a chart opens. After
+a **stock split**, the older prices change (a 4-for-1 split divides them by
+4; a 1-for-10 reverse split multiplies them by 10). Each top-up re-reads
+the last two weeks of bars it already has; when they no longer match the
+feed, Fillmark reads the whole history again, so the chart, indicators,
+Radar and Rebalancer have no cliff on the split day. 5-minute bars older
+than the feed still has are scaled by the split instead of dropped.
+
 ## Related
 
 - [Panels beside the chart](chart-panels.md)
