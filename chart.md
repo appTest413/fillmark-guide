@@ -3,12 +3,16 @@
 [← User guide](README.md)
 
 The chart is Fillmark's main view: type a symbol at the top left (SPY,
-/MES for a future, BTC/USD), pick a timeframe (5m, 15m, 1h, D, W), and
+/MES for a future, BTC/USD), pick a timeframe (5m, 15m, 1h, 4h, D, W), and
 recent symbols sit beside the box as chips.
 
 ![The main screen: SPY daily with support/resistance zones, auto trend lines, the tool column, the indicator strip with RSI, MACD and squeeze panes, and the panels beside it](images/chart.png)
 
-On the PC the [panels](chart-panels.md) sit to the right: the timeframe table (top), Levels and Options.
+On the PC the [panels](chart-panels.md) sit to the right: the timeframe table (top), Levels, [Ask AI](chart-panels.md#ask-ai) and Options.
+
+**4h bars** start at the 09:30 New York open, as TradingView draws them, so a
+US stock's day has two: 09:30–13:30 and a shorter 13:30–16:00. Like 15m and
+1h, they're built from the 5-minute bars.
 
 ## The header row
 

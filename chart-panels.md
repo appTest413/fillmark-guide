@@ -75,7 +75,7 @@ The symbol on every timeframe at once (5m to weekly):
 
 Hover any label for what it means.
 
-![The timeframe table for SPY: trend, distance from the 20-, 50- and 200-bar averages and VWAP, RSI, MACD histogram, squeeze, momentum, ADX and ATR on 5m, 15m, 1h, daily and weekly, with the chart's own timeframe (D) shaded](images/timeframe-table.png)
+![The timeframe table for SPY: trend, distance from the 20-, 50- and 200-bar averages and VWAP, RSI, MACD histogram, squeeze, momentum, ADX and ATR on 5m, 15m, 1h, daily and weekly (4h now sits between 1h and daily), with the chart's own timeframe (D) shaded](images/timeframe-table.png)
 
 | Row | How to read it |
 |---|---|
@@ -120,6 +120,29 @@ nearest support is the 20-day low, which is also the previous day's low
 the 200-day average (732.73). The HVN percentages are each node's volume
 against the biggest one (100%). Volume is normal for the time of day (1.32×
 the average).
+
+## Ask AI
+
+Ask the AI you chose (the same one and key as
+[Study with AI](study-with-ai.md)) about the chart on screen.
+
+| Part | What it does |
+|---|---|
+| **The starters** | **Read this chart**, **Where are support and resistance?**, **Do the higher timeframes agree?**, **What would change the picture?**: one tap asks it |
+| **The question box** | Type your own question, e.g. "is this a good spot to add?"; then ask follow-ups |
+| **New conversation** | Clears the screen and starts again |
+| **Past questions on …** | This symbol's earlier conversations: open one to read it or continue it, **Remove** to delete it |
+
+**What the AI gets:** market data only: the latest 120 bars of the
+timeframe shown, every timeframe's readings from the
+[timeframe table](#the-timeframe-table) (trend, distance from the averages,
+RSI, MACD, ADX, ATR, the squeeze), and the [Levels](#levels) panel's nearest
+support and resistance. Nothing from your journal, positions or accounts.
+The chart goes with the first question; switch timeframe and the next
+follow-up sends that chart as well.
+
+The latest 30 conversations are kept and synced to your other devices with
+the chart settings. Answers are informational, not advice.
 
 ## Options
 
