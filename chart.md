@@ -8,7 +8,7 @@ recent symbols sit beside the box as chips.
 
 ![The main screen: SPY daily with support/resistance zones, auto trend lines, the tool column, the indicator strip with RSI, MACD and squeeze panes, and the panels beside it](images/chart.png)
 
-On the PC the [panels](chart-panels.md) sit to the right: the timeframe table (top), Levels, [Ask AI](chart-panels.md#ask-ai) and Options.
+On the PC the [panels](chart-panels.md) sit to the right: the timeframe table (top), Levels and Options.
 
 **4h bars** start at the 09:30 New York open, as TradingView draws them, so a
 US stock's day has two: 09:30–13:30 and a shorter 13:30–16:00. Like 15m and
@@ -27,9 +27,38 @@ Above the chart:
   ↓ **Downtrend** with its strength (1–3 bars: weak, moderate, strong), or
   ↔ **Range-bound**. Beside it, **MKT** gives the same for SPY. Hover for the
   ADX and the four votes behind it. It describes price, not what to do.
+- **✦ Ask AI** (right, beside Maximize): opens a window over the page to ask
+  the AI about this chart; see [Ask AI](#ask-ai) below.
 - **Maximize** (the corners icon, right): fills the window with the chart
   (the whole screen on the phone); the same icon or Esc comes back. The tool
   column stays usable while maximized.
+
+## Ask AI
+
+**✦ Ask AI** in the chart's header row opens a window over the page (bottom
+right on the PC; drag its corner to resize it; on the phone it fills the
+screen). The chart stays usable beside it, so you can switch timeframe and
+keep asking. It uses the AI you chose (the same one and key as
+[Study with AI](study-with-ai.md)).
+
+| Part | What it does |
+|---|---|
+| **The starters** | **Read this chart**, **Where are support and resistance?**, **Do the higher timeframes agree?**, **What would change the picture?**: one tap asks it |
+| **The question box** | Type your own question, e.g. "is this a good spot to add?"; then ask follow-ups |
+| **New conversation** | Clears the screen and starts again |
+| **✕** | Closes the window; the conversation stays under Past questions |
+| **Past questions on …** | This symbol's earlier conversations: open one to read it or continue it, **Remove** to delete it |
+
+**What the AI gets:** market data only: the latest 120 bars of the
+timeframe shown, every timeframe's readings from the
+[timeframe table](chart-panels.md#the-timeframe-table) (trend, distance from the averages,
+RSI, MACD, ADX, ATR, the squeeze), and the [Levels](chart-panels.md#levels) panel's nearest
+support and resistance. Nothing from your journal, positions or accounts.
+The chart goes with the first question; switch timeframe and the next
+follow-up sends that chart as well.
+
+The latest 30 conversations are kept and synced to your other devices with
+the chart settings. Answers are informational, not advice.
 
 ## The tool column
 
