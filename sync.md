@@ -53,7 +53,9 @@ files: don't show it on a shared screen or in a screenshot.
 
 When Fillmark opens or comes back on screen, a few seconds after you change
 something that syncs, and every 2 minutes. The phone pauses Fillmark in the
-background, so open it to bring it up to date. The Alerts screen shows how
+background, so open it to bring it up to date. After a long gap it
+downloads several files at once to catch up, and if one fails it stops there
+and picks up from that file next time. The Alerts screen shows how
 long ago the last sync was ("Synced 20s ago", or "Sync failed" with the
 reason on hover). What arrives shows by itself, without a reload.
 
